@@ -1,0 +1,45 @@
+body {
+  text-align: center;
+  background-color: white;
+  font-family: Arial, sans-serif;
+  transition: background-color 0.3s;
+}
+
+h2, h3, p {
+  transition: color 0.3s;
+}
+
+#daftar-bunga img {
+  width: 100px;
+  margin: 10px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.2s;
+}
+
+#daftar-bunga img:hover {
+  transform: scale(1.1);
+}
+
+#keranjang {
+  margin: 20px auto;
+  min-height: 100px;
+  width: 80%;
+  border: 2px dashed gray;
+  padding: 10px;
+  border-radius: 15px;
+}
+
+#keranjang img {
+  width: 80px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+button {
+  margin: 5px;
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
